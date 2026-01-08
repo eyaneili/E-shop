@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/fragment_orders">
+
+    <!-- Page Mes Commandes -->
+    <fragment
+        android:id="@+id/fragment_orders"
+        android:name="tn.rnu.isetr.eshop_pro.ui.order.OrdersFragment"
+        android:label="Mes Commandes"
+        tools:layout="@layout/fragment_orders" />
+
+    <!-- Page Contact -->
+    <fragment
+        android:id="@+id/fragment_contact"
+        android:name="tn.rnu.isetr.eshop_pro.ui.contact.ContactFragment"
+        android:label="Contact"
+        tools:layout="@layout/fragment_contact" />
+
+    <!-- Profil (AJOUTÉ ICI) -->
+    <fragment
+        android:id="@+id/fragment_profile"
+        android:name="tn.rnu.isetr.eshop_pro.ui.profile.ProfileFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profile" />
+</navigation>

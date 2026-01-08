@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="indigo_600">#4f46e5</color>
+    <color name="indigo_700">#4338ca</color>
+    <color name="gray_50">#f9fafb</color>
+    <color name="gray_800">#1f2937</color>
+    <color name="white">#FFFFFF</color>
+</resources>
